@@ -27,6 +27,9 @@ This [guide from Bowling Green State University](http://www.bgsu.edu/content/dam
 
 ### Platform Notes
 
+#### Word Notes
+If you are using Word you may have to fill in various fields like the paper title, authors, language, and title display.  The Full Check report will detail what to click where to make it all happen.
+
 #### LaTeX Notes
 If you are using LaTeX, make sure you used (and started with) the latest version of the template.  This fills out various sections to make things happen automatically such as: 
 
@@ -53,7 +56,4 @@ If you are using LaTeX, make sure you used (and started with) the latest version
   hypertexnames=false
 }
 ```
-
-#### Word Notes
-If you are using Word you may have to fill in various fields like the paper title, authors, language, and title display.  The Full Check report will detail what to click where to make it all happen.
 
