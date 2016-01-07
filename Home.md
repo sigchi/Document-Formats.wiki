@@ -25,9 +25,9 @@ With your PDF from Word or from LaTeX in hand, you'll need to open up **Adobe Ac
 
 This [guide from Bowling Green State University](http://www.bgsu.edu/content/dam/BGSU/graduate-college/doc/instructions-for-acrobat-pro-XI-pc.pdf) describes how to do the preflight for Acrobat Pro XI with screenshots.
 
-## Platform Notes
+### Platform Notes
 
-### LaTeX Notes
+#### LaTeX Notes
 If you are using LaTeX, make sure you used (and started with) the latest version of the template.  This fills out various sections to make things happen automatically such as: 
 
 ```
@@ -54,6 +54,6 @@ If you are using LaTeX, make sure you used (and started with) the latest version
 }
 ```
 
-### Word Notes
+#### Word Notes
 If you are using Word you may have to fill in various fields like the paper title, authors, language, and title display.  The Full Check report will detail what to click where to make it all happen.
 
