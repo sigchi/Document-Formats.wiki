@@ -1,6 +1,4 @@
-# Tips & Tricks
-
-## Organizing Citations in LaTeX
+### Organizing Citations in LaTeX
 
 By default, LaTeX orders bibliographic citations in the order in which they are typed in source. 
 The `cite` package (<https://www.ctan.org/pkg/cite>) provides some functionality to put them in numerical order. 
