@@ -1,5 +1,3 @@
-# Accessibility 
-
 ### [Step 1] Adding Tags
 With your PDF from Word or from LaTeX in hand, you'll need to open up **Adobe Acrobat Pro DC**. I'm using version 2015.009.20077 on a Mac.
 
