@@ -1,23 +1,10 @@
-### [Step 1] Adding Tags
-With your PDF from Word or from LaTeX in hand, you'll need to open up **Adobe Acrobat Pro DC**. I'm using version 2015.009.20077 on a Mac.
+## SIGACCESSS
 
-1. Click **Tools** in the upper left or right corner (if you have version XI). 
-2. Find **Accessibility** and open it.
-3. In the right sidebar, click **Autotag Document**.
-4. Click **Full Check** and address any issues you might see that are addressable.
-5. Save the document.
+Our friends and experts at SIGACCESS have [the best and most complete guide to making accessible PDF submissions](http://www.sigaccess.org/welcome-to-sigaccess/resources/accessible-pdf-author-guide/).  Please refer to it as it will tell you everything you need to know, what works, what doesn't work and why. 
 
-### [Step 2] Preflight (saving with embedded fonts)
+## Other things
 
-1. Click **Tools** in the upper left or right corner (if you have version XI). 
-2. Find **Print Production** and open it.
-3. In the right sidebar, click **Preflight**.
-4. Find **Embed fonts (even if text is invisible)**. Two ways to do this:
-  * Look under **PDF Fixups** then click on it.
-  * Search for "Fonts" in the search box then click on it. 
-5. Click **Analyze and fix** and it will ask for a location to save the PDF with the embedded fonts.
-
-This [guide from Bowling Green State University](http://www.bgsu.edu/content/dam/BGSU/graduate-college/doc/instructions-for-acrobat-pro-XI-pc.pdf) describes how to do the preflight for Acrobat Pro XI with screenshots.
+Do follow [the guide listed above](http://www.sigaccess.org/welcome-to-sigaccess/resources/accessible-pdf-author-guide/), but a few other folk have listed some tips and tricks too. 
 
 ### Platform Notes
 
